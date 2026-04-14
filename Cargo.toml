@@ -20,4 +20,4 @@ keywords = ["pkcs8", "cellar", "ed25519"]
 untrusted = "0.7"
 
 [dev-dependencies]
-rand = "0.8"
+rand = "0.9"
